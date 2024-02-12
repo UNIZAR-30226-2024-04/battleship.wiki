@@ -4,13 +4,13 @@
 
 Aquí encontrarás toda la información que necesitas para convertirte en un experto estratega naval y hundir las flotas de tus oponentes.
 
-## ¿Qué es "Hundir la Flota"?
+## ¿Qué es Battleship?
 
 "Hundir la Flota" es un juego de estrategia clásico donde dos jugadores compiten para hundir las flotas del otro. Cada jugador dispone de una cuadrícula en la que coloca sus barcos de manera estratégica. Luego, los jugadores se turnan para intentar adivinar la ubicación de los barcos enemigos y así hundirlos.
 
 ## Contenido de la Wiki
 
-- **Reglas del Juego**: Aquí encontrarás una explicación detallada de cómo jugar a "Hundir la Flota", desde la disposición inicial de los barcos hasta las reglas para realizar los ataques.
+- **Reglas del Juego**: Aquí encontrarás una explicación detallada de cómo jugar a Battleship , desde la disposición inicial de los barcos hasta las reglas para realizar los ataques.
   
 - **Estrategias**: Descubre las mejores estrategias para derrotar a tus oponentes y dominar el juego. Desde tácticas básicas hasta movimientos avanzados, esta sección te ayudará a mejorar tus habilidades como comandante naval.
   
@@ -26,5 +26,5 @@ Esta Wiki es un proyecto en constante crecimiento y mejora, y tu contribución e
 
 ## ¡Comencemos!
 
-Explora nuestra Wiki y sumérgete en el emocionante mundo de "Hundir la Flota". ¡Que la estrategia esté de tu lado y que tus ataques sean certeros!
+Explora nuestra Wiki y sumérgete en el emocionante mundo de Battleship . ¡Que la estrategia esté de tu lado y que tus ataques sean certeros!
 
